@@ -37,7 +37,7 @@ Changelog = "https://github.com/GraphRapids/GraphRender/blob/main/CHANGELOG.md"
 
 [project.optional-dependencies]
 dev = [
-    "pytest>=8.0",
+    "pytest>=9.0.3",
 ]
 
 [tool.setuptools]
